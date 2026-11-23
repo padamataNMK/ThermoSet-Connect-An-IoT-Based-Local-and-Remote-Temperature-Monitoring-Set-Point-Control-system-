@@ -2,7 +2,7 @@
 
 # 🌡️ ThermoSet Connect
 
-### IoT-Based Local & Remote Temperature Monitoring, Set-Point Control and Alert System
+### ThermoSet Connect: An IoT-Based Local and Remote Temperature Monitoring & Set-Point Control system 
 
 ![MCU](https://img.shields.io/badge/MCU-LPC2148%20(ARM7)-0b6e99?style=for-the-badge)
 ![IDE](https://img.shields.io/badge/IDE-Keil%20uVision-orange?style=for-the-badge)
@@ -213,7 +213,7 @@ Each Wi-Fi bring-up step is tried **up to 5 times**. If `AT`, `ATE0`, `AT+CIPMUX
 
 **1. Clone**
 ```bash
-git clone https://github.com/venkateswararaochirapu/ThermoSet-Connect-An-IoT-Based-Local-and-Remote-Temperature-Monitoring-and-Set-Point-Control.git
+gh repo clone padamataNMK/ThermoSet-Connect-An-IoT-Based-Local-and-Remote-Temperature-Monitoring-Set-Point-Control-system-
 ```
 
 **2. Enter your Wi-Fi and ThingSpeak details (local only)**
